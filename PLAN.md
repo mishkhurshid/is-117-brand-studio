@@ -23,7 +23,7 @@
 | Risk | Shopper may miss free outfit guidance | Styling may bury checkout, particularly on a phone |
 | Check | Can a tester reach a correct demo confirmation without help? | Can a tester find checkout easily even if they skip the optional styling choice? |
 
-**Choice:** Start with **A** as the main route because the assignment's core shopper task is choosing and buying the demo T-shirt without friction. Keep **B** as a second, clearly labeled route to compare with the *same* product, price, size options, storage schema and total. Both paths should be usable without entering style preferences. This is a proposed Plan decision, not a recorded student browser trial.
+**Choice:** Start with **A** as the main route because the assignment's core shopper task is choosing and buying the demo T-shirt without friction. Keep **B** as a second, clearly labeled route to compare with the *same* product, price, size options, storage schema and total. Both paths should be usable without entering style preferences. Student approved both shopping designs on November 30, 2026. The A-first recommendation is AI-assisted; no new browser trial is claimed.
 
 **Tiny route sketches:**
 
@@ -100,7 +100,7 @@ Existing STAR feedback is useful, but not a substitute for the new classmate's e
 | [#4 — Complete secondary shopper card](https://github.com/mishkhurshid/is-117-brand-studio/issues/4) | **Adopt in this Plan** | Explicitly explain the secondary shopper's polished casual-work goal; test with a classmate rather than claiming audience validation. |
 | [#3 — Conflicting completion status](https://github.com/mishkhurshid/is-117-brand-studio/issues/3) | **Adopt for clarity** | This record explicitly distinguishes existing completed storefront from future unbuilt checkout. README/SPEC status conflict should be reconciled separately before Demo Day. |
 
-**AI review process and human review:** Assistant read STAR's `SPEC.md`, working `public/index.html` and GitHub issues; compared two pathways; preserved the student's existing STAR identity, truthful persuasion methods and $28 fictional price; then proposed storage/checks. Student must review the recommended A path, accessible copy and data fields before any code is built. AI suggestions are *proposals* until approved. Do not confuse issue suggestions with demonstrated test results.
+**AI review process and human review:** Assistant read STAR's `SPEC.md`, working `public/index.html` and GitHub issues; compared two pathways; preserved the student's existing STAR identity, truthful persuasion methods and $28 fictional price; then proposed storage/checks. Student must review the recommended A path, accessible copy and data fields before any code is built. The student approved both shopping designs on November 30; remaining implementation details and feedback decisions should be reviewed before coding. Do not confuse issue suggestions with demonstrated test results.
 
 ### New peer explanation/retest (pending actual response)
 **Peer review request recorded:** [Issue #undefined](https://github.com/mishkhurshid/is-117-brand-studio/issues/undefined).
@@ -109,7 +109,7 @@ Ask a classmate: **“As a shopper, I want to review size, quantity, and total b
 If still waiting by the Dec 1 deadline, keep the request documented and contact Professor Williams. The Plan itself may be submitted on time with pending status.
 
 ## Next build and evidence checklist
-- [ ] Student confirms A-first route versus B style-first route
+- [x] Student approved both shopping designs (November 30, 2026)
 - [ ] Student reviews this Plan and the React explanation in their own words
 - [ ] Implement A/B demo checkout and shared localStorage history on GitHub Pages
 - [ ] Test reference + **$56.00** total after reload on the *published* Pages URL; record actual observed reference/result
