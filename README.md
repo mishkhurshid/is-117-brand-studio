@@ -1,3 +1,5 @@
+**December 1 Plan checkpoint:** [Two STAR shopping routes, user stories, demo checkout storage and review plan](PLAN.md). The new checkout is planned, not yet implemented. Review request: [GitHub issue #undefined](https://github.com/mishkhurshid/is-117-brand-studio/issues/undefined).
+
 ## STAR — Completed Project
 
 Live website: https://mishkhurshid.github.io/is-117-brand-studio/index.html
