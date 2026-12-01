@@ -103,6 +103,7 @@ Existing STAR feedback is useful, but not a substitute for the new classmate's e
 **AI review process and human review:** Assistant read STAR's `SPEC.md`, working `public/index.html` and GitHub issues; compared two pathways; preserved the student's existing STAR identity, truthful persuasion methods and $28 fictional price; then proposed storage/checks. Student must review the recommended A path, accessible copy and data fields before any code is built. AI suggestions are *proposals* until approved. Do not confuse issue suggestions with demonstrated test results.
 
 ### New peer explanation/retest (pending actual response)
+**Peer review request recorded:** [Issue #undefined](https://github.com/mishkhurshid/is-117-brand-studio/issues/undefined).
 Ask a classmate: **“As a shopper, I want to review size, quantity, and total before I place a demo order so I don't confirm the wrong purchase.”** Ask them to explain the story in their own words, describe testing **M × 2 = $56.00**, and identify a confusing step in **both A and B**. Save their exact feedback in a linked GitHub issue; choose fix/investigate/defer/decline with a reason; link that issue number in the revision commit; **ask the reviewer to retry before closing**. Do not invent feedback, a test result or a successful retest.
 
 If still waiting by the Dec 1 deadline, keep the request documented and contact Professor Williams. The Plan itself may be submitted on time with pending status.
