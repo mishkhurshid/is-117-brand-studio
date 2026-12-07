@@ -1,4 +1,10 @@
-**December 1 Plan checkpoint:** [Two STAR shopping routes, user stories, demo checkout storage and review plan](PLAN.md). The new checkout is planned, not yet implemented. Review request: [GitHub issue #undefined](https://github.com/mishkhurshid/is-117-brand-studio/issues/undefined).
+# STAR Build A/B — December 6, 2026
+
+**Build hub:** [STAR A/B build record](public/build.html) · [Version A: shop-first](https://mishkhurshid.github.io/is-117-brand-studio/version-a.html) · [Version B: style-first](https://mishkhurshid.github.io/is-117-brand-studio/version-b.html) · [Issue #16](https://github.com/mishkhurshid/is-117-brand-studio/issues/16).
+
+Two checkout routes and shared browser-only demo order history have been implemented with fictional $28 unit pricing, S/M/L/XL and quantity 1–5. This records **implementation, not a completed classmate test or verified published-browser order**. Actual test reference, $56 result after reload, accessibility/browser results and classmate feedback remain to be observed and documented. Both routes use the key `star_demo_orders_v1` on the same origin. The original storefront remains preserved.
+
+**December 1 Plan checkpoint:** [Two STAR shopping routes, user stories, demo checkout storage and review plan](PLAN.md). The new checkout is planned, not yet implemented. Review request: [GitHub issue #16](https://github.com/mishkhurshid/is-117-brand-studio/issues/16).
 
 ## STAR — Completed Project
 
