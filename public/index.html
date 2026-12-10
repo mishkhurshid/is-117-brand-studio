@@ -48,7 +48,7 @@
             A timeless everyday essential that brings simplicity and elegance to
             everyday outfits.
           </p>
-          <a class="button button-primary" href="#product-section">
+          <a class="button button-primary" href="#fit-studio">
             Explore the Collection <span aria-hidden="true">↘</span>
           </a>
         </div>
@@ -65,7 +65,8 @@
         </figure>
       </section>
 
-      <section
+      <section class="wrap" id="fit-studio" aria-labelledby="fit-studio-title" style="padding-block:48px"><p class="eyebrow">STAR / The capsule studio</p><h2 id="fit-studio-title">One white tee. Your signature.</h2><p>Design a concept look around the same essential. Explore silhouette, finish and occasion before visiting the original demo shop.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;align-items:center"><figure style="margin:0;background:#e8e5df;padding:20px;text-align:center;border-radius:12px"><img id="fit-preview" src="assets/white-shirt.svg" alt="Illustrative white tee silhouette" width="240" height="264" style="max-width:80%;height:auto;transition:transform .2s"><figcaption id="fit-caption">Classic / clean finish</figcaption></figure><div><p><label for="fit-choice">Silhouette</label><br><select id="fit-choice"><option value="classic">Classic</option><option value="oversized">Oversized</option><option value="fitted">Fitted</option></select></p><p><label for="finish-choice">Concept finish</label><br><select id="finish-choice"><option value="clean">Clean white</option><option value="heavy">Heavyweight concept</option><option value="detail">Contrast stitch concept</option></select></p><p><label for="occasion-choice">Your occasion</label><br><select id="occasion-choice"><option value="class">Campus</option><option value="work">Smart casual</option><option value="weekend">Weekend</option></select></p><p id="fit-result" role="status"></p><p><small>Illustrative configuration and fictional pricing only. The original demo bag remains a separate fixed-price white tee; this studio does not place orders or collect data.</small></p><a class="button button-primary" href="#product-section">Explore original tee</a></div></div></section>
+<section
         id="product-section"
         class="product-section wrap"
         aria-labelledby="product-title"
@@ -270,5 +271,7 @@
       <p class="footer-tagline">No checkout or payment.</p>
       <a href="styleguide.html">Brand details</a>
     </footer>
-  </body>
+  <script>(()=>{const fit=document.getElementById('fit-choice'),finish=document.getElementById('finish-choice'),occasion=document.getElementById('occasion-choice');function render(){const f={classic:[1,0,'balanced everyday silhouette'],oversized:[1.15,4,'relaxed silhouette'],fitted:[.85,2,'closer silhouette']}[fit.value],d={clean:[0,'clean finish'],heavy:[6,'heavyweight concept'],detail:[3,'contrast stitch concept']}[finish.value],o={class:'Straight-leg jeans and sneakers',work:'Tailored trousers and a blazer',weekend:'Relaxed denim and an open overshirt'}[occasion.value];document.getElementById('fit-preview').style.transform='scaleX('+f[0]+')';document.getElementById('fit-caption').textContent=fit.options[fit.selectedIndex].text+' / '+d[1];document.getElementById('fit-result').textContent='Concept estimate: 
+</html>
++(28+f[1]+d[0])+'. '+f[2]+'. Style with: '+o+'.';}for(const el of [fit,finish,occasion])el.addEventListener('change',render);render();})();</script></body>
 </html>
